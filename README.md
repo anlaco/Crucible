@@ -142,6 +142,11 @@ Decisiones de fondo en [`docs/adr/`](docs/adr/):
 
 ## Licencia
 
+Copyright (C) 2026 Angel Laforga Olabarria (ANLACO). Ver [NOTICE](NOTICE).
+
 Apache-2.0. Elegida a propósito: que se linken y adopten como referencia
 (sin el copyleft del AGPL del producto Anvil). Ver
 [`docs/adr/0001-estandar-declarativo-apache-separado-de-anvil.md`](docs/adr/0001-estandar-declarativo-apache-separado-de-anvil.md).
+
+"ANLACO" y "Solder" son marcas: ver [TRADEMARKS.md](TRADEMARKS.md). Los textos de licencia están pendientes
+de revisión por un abogado de propiedad intelectual.
